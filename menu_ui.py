@@ -1,0 +1,11 @@
+def show_menu():
+    print("\n==============================")
+    print("     DAILY EXPENSE TRACKER")
+    print("==============================")
+    print("1. Add Expense")
+    print("2. View Expenses")
+    print("3. Category Report")
+    print("4. Date Range Report")
+    print("5. Search Expense")
+    print("6. Backup Data")
+    print("7. Exit")
